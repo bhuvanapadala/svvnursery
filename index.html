@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Veera Vigneswara Nursery</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <style>
+  body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #0288d1;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* wrap items on smaller screens */
+}
+
+header img {
+  height: 50px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap; /* wrap links if needed */
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  color: #003366;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* Banner */
+.banner {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.banner h1 {
+  font-size: 36px;
+  color: #01579b;
+  margin: 10px 0;
+}
+
+.banner p {
+  font-size: 18px;
+  color: #0277bd;
+  margin: 5px 0;
+}
+
+/* Plant Grid */
+.plants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.plant {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.plant:hover {
+  transform: translateY(-5px);
+}
+
+.plant img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.plant h3 {
+  margin: 10px 0;
+  color: #01579b;
+}
+
+.plant button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #0288d1;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.plant button:hover {
+  background: #01579b;
+}
+
+/* Footer */
+footer {
+  background: #0288d1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* --------- Responsive --------- */
+
+/* Laptops / Tablets */
+@media (max-width: 1024px) {
+  nav {
+    gap: 25px;
+  }
+
+  .banner h1 {
+    font-size: 30px;
+  }
+
+  .banner p {
+    font-size: 16px;
+  }
+}
+
+/* Tablets / Large Mobiles */
+@media (max-width: 768px) {
+  header {
+    flex-direction: row; /* stack logo + nav */
+    align-items: center;
+    padding: 15px;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .banner h1 {
+    font-size: 24px;
+  }
+
+  .banner p {
+    font-size: 14px;
+  }
+
+  .plants {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+}
+
+/* Small Mobiles */
+@media (max-width: 480px) {
+  nav {
+    flex-direction: row; /* stack links vertically */
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .banner h1 {
+    font-size: 20px;
+  }
+
+  .banner p {
+    font-size: 12px;
+  }
+
+  .plants {
+    grid-template-columns: 1fr; /* single column */
+    padding: 15px;
+  }
+}
+</style>
+
+
+
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="landmarks.html">Landmarks</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <h1>🌱 Welcome to Sri Veera Vigneswara Nursery 🌱</h1>
+    <p style="font-size:18px; font-weight:700;"> All kinds of plants are available here</p>
+  </section>
+
+  <section class="plants">
+    <div class="plant">
+      <img src="images/image1.jpg" alt="Bougainvillea">
+      <h3>Bougainvillea/బోగెన్‌విల్లియా</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image2.jpg" alt="Bonsai7">
+      <h3>Bonsai/బోన్సాయి</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image3.jpg" alt="Banginipilli Mamidi">
+      <h3>Banginipilli Mamidi/బంగిణిపిల్లి మామిడి</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image4.jpg" alt="Bonsai">
+      <h3>Bonsai/బోన్సాయి</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image5.jpg" alt="Bougainvillea Multi Color">
+      <h3>Bougainvillea Multi Color/బోగెన్‌విల్లియా మల్టీ కలర్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image6.jpg" alt="Alpinia">
+      <h3>Alpinia/అల్పినియా</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image7.jpg" alt="Heliconia">
+      <h3>Heliconia/హెలికోనియా</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image8.jpg" alt="Bougainvillea Multi Color">
+      <h3>Bougainvillea Multi Color/బోగెన్‌విల్లియా మల్టీ కలర్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image10.jpg" alt="Foxtail Palm">
+      <h3>Foxtail Palm/ఫాక్స్‌టెయిల్ పామ్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image11.jpg" alt="Plumeria White">
+      <h3>Plumeria White/ప్లూమేరియా వైట్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image12.jpg" alt="Plumeria Pink">
+      <h3>Plumeria Pink/ప్లూమేరియా పింక్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image13.jpg" alt="Adenium">
+      <h3>Adenium/అడీనియం</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image14.jpg" alt="Ficus Microcarpa">
+      <h3>Ficus Microcarpa/ఫికస్ మైక్రోకార్పా</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image15.jpg" alt="Bismarck Palm">
+      <h3>Bismarck Palm/బిస్మార్క్ పామ్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image16.jpg" alt="Bonsai">
+      <h3>Bonsai/బోన్సాయి</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image17.jpg" alt="Bonsai">
+      <h3>Bonsai/బోన్సాయి</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image18.jpg" alt="Copernicia Alba Palm">
+      <h3>Copernicia Alba Palm/కోపర్నిషియా ఆల్బా పామ్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image19.jpg" alt="Alkaline Pong Pong">
+      <h3>Alkaline Pong Pong/అల్కలైన్ పాంగ్ పాంగ్</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+    <div class="plant">
+      <img src="images/image20.jpg" alt="Cordia Sebestena">
+      <h3>Cordia Sebestena/కార్డియా సెబెస్టెనా</h3>
+      <button onclick="window.open('https://wa.me/917569791398','_blank')">Order on WhatsApp</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sri Veera Vigneswara Nursery | All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

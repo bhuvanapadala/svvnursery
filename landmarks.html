@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Veera Vigneswara Nursery</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <style>
+  body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #0288d1;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+header img {
+  height: 50px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  color: #003366;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #01579b; /* Pleasant blue */
+  margin: 20px 0;
+}
+
+
+/* Location Section */
+.location-section {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.location-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #01579b;
+}
+
+iframe {
+  width: 90%;
+  max-width: 800px;
+  height: 400px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+iframe:hover {
+  transform: scale(1.02);
+}
+
+.map-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #0288d1;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.map-link:hover {
+  background: #01579b;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+  background: #0288d1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* -------- Responsive Breakpoints -------- */
+
+/* Laptop / Small PC */
+@media (max-width: 1200px) {
+  .location-section h2 {
+    font-size: 28px;
+  }
+  iframe {
+    height: 350px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  nav {
+    gap: 30px;
+  }
+  .location-section h2 {
+    font-size: 26px;
+  }
+  iframe {
+    height: 300px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: row;
+    align-items: center;
+    padding: 15px;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .location-section h2 {
+    font-size: 24px;
+  }
+
+  iframe {
+    height: 250px;
+  }
+
+  .map-link {
+    padding: 10px 16px;
+  }
+}
+
+/* Very small mobile */
+@media (max-width: 480px) {
+  nav {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .location-section h2 {
+    font-size: 20px;
+  }
+
+  iframe {
+    height: 200px;
+  }
+
+  .map-link {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+</style>
+
+
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="landmarks.html">Landmarks</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <h1 class="page-title">🌱 Sri Veera Vigneswara Nursery 🌱</h1>
+
+  <section class="location-section">
+    <h2>📍 Find Us Here</h2>
+    <!-- Google Map Embed -->
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d977344.3278961508!2d80.659296246875!3d16.888193800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a37bd0076a041ef%3A0x88889bf9000a781a!2sSRI%20VEERA%20VIGNESWARA%20NURSERY!5e0!3m2!1sen!2sin!4v1756129684999!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+     </iframe>
+    <br>
+    <!-- Clickable Button to Open Maps -->
+    <a class="map-link" href="https://maps.app.goo.gl/jS1LxGVqoVPb9BVHA" target="_blank">
+      Open in Google Maps
+    </a>
+  </section>
+
+  <footer>
+    <p>© 2025 Sri Veera Vigneswara Nursery | All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
